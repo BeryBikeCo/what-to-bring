@@ -1,0 +1,2408 @@
+{
+ "rows": [
+  {
+   "id": "i-QQvlkh-98Z",
+   "values": {
+    "c-mJ3mPN5dWu": "บัตรประชาชน",
+    "c-4bDMAnF8dU": "Thai ID card",
+    "c-S06nPMHPYN": "Documents",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Thai residents",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 10
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0
+    },
+    "c-ykxVqM3zH8": "Valuable",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "ใช้ตอนรับรถเช่าและเช็กอินที่พัก",
+    "c-8pgF3Wx_Wb": "For picking up a rental and checking in",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 10
+    }
+   }
+  },
+  {
+   "id": "i-wvlyPj0dIU",
+   "values": {
+    "c-mJ3mPN5dWu": "พาสปอร์ต",
+    "c-4bDMAnF8dU": "Passport",
+    "c-S06nPMHPYN": "Documents",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Visitors",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 40
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.1
+    },
+    "c-ykxVqM3zH8": "Valuable",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "เราขอดูตอนรับรถเช่า และที่พักส่วนใหญ่ขอตอนเช็กอิน",
+    "c-8pgF3Wx_Wb": "We check it when you pick up a rental, and most places to stay ask for it at check-in",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 20
+    }
+   }
+  },
+  {
+   "id": "i-kHvxG8jclJ",
+   "values": {
+    "c-mJ3mPN5dWu": "ข้อมูลประกันเดินทาง",
+    "c-4bDMAnF8dU": "Travel insurance details",
+    "c-S06nPMHPYN": "Documents",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Visitors",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 5
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0
+    },
+    "c-ykxVqM3zH8": "Valuable",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "ลองเช็กว่าคุ้มครองการปั่นจักรยานด้วย",
+    "c-8pgF3Wx_Wb": "Check that your policy covers cycling",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 30
+    }
+   }
+  },
+  {
+   "id": "i-cTVK87gfZP",
+   "values": {
+    "c-mJ3mPN5dWu": "เงินสดและบัตร",
+    "c-4bDMAnF8dU": "Cash and cards",
+    "c-S06nPMHPYN": "Documents",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 50
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.1
+    },
+    "c-ykxVqM3zH8": "Valuable",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "ร้านเล็กนอกเมืองหลายที่รับเงินสดหรือ QR พร้อมเพย์",
+    "c-8pgF3Wx_Wb": "Many small shops outside the city take cash or Thai QR only",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 40
+    }
+   }
+  },
+  {
+   "id": "i-hbqCxBEY5N",
+   "values": {
+    "c-mJ3mPN5dWu": "เบอร์ติดต่อฉุกเฉิน (จดใส่กระดาษ)",
+    "c-4bDMAnF8dU": "Emergency contacts on paper",
+    "c-S06nPMHPYN": "Documents",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 5
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0
+    },
+    "c-ykxVqM3zH8": "Valuable",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "เผื่อมือถือแบตหมด",
+    "c-8pgF3Wx_Wb": "In case your phone runs out of battery",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 50
+    }
+   }
+  },
+  {
+   "id": "i-KfMzb3si57",
+   "values": {
+    "c-mJ3mPN5dWu": "หมวกกันน็อก",
+    "c-4bDMAnF8dU": "Helmet",
+    "c-S06nPMHPYN": "Riding gear",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 350
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0
+    },
+    "c-ykxVqM3zH8": "Worn",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": {
+     "rowId": "i-_dzdc1rSWG",
+     "name": "หมวกกันน็อก EXPL 500 (ดำ)"
+    },
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 60
+    }
+   }
+  },
+  {
+   "id": "i-JJ-tavUAcU",
+   "values": {
+    "c-mJ3mPN5dWu": "ถุงมือปั่นจักรยาน",
+    "c-4bDMAnF8dU": "Cycling gloves",
+    "c-S06nPMHPYN": "Riding gear",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 60
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0
+    },
+    "c-ykxVqM3zH8": "Worn",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "ช่วยลดอาการเหน็บชาที่มือเวลาปั่นนาน",
+    "c-8pgF3Wx_Wb": "Helps with numb hands on long days",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 70
+    }
+   }
+  },
+  {
+   "id": "i-BCjVCOjgTK",
+   "values": {
+    "c-mJ3mPN5dWu": "แว่นกันแดด",
+    "c-4bDMAnF8dU": "Sunglasses",
+    "c-S06nPMHPYN": "Riding gear",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 30
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0
+    },
+    "c-ykxVqM3zH8": "Worn",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "กันแดดและฝุ่น",
+    "c-8pgF3Wx_Wb": "For sun and dust",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 80
+    }
+   }
+  },
+  {
+   "id": "i-eKwn6K_oPL",
+   "values": {
+    "c-mJ3mPN5dWu": "รองเท้าปั่นหรือรองเท้าผ้าใบพื้นแข็ง",
+    "c-4bDMAnF8dU": "Cycling shoes or stiff sneakers",
+    "c-S06nPMHPYN": "Riding gear",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 700
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0
+    },
+    "c-ykxVqM3zH8": "Worn",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 90
+    }
+   }
+  },
+  {
+   "id": "i-TQ518UlRSY",
+   "values": {
+    "c-mJ3mPN5dWu": "ปลอกแขนกันแดด",
+    "c-4bDMAnF8dU": "Sun sleeves",
+    "c-S06nPMHPYN": "Riding gear",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [
+     "Hot"
+    ],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 60
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.2
+    },
+    "c-ykxVqM3zH8": "Access",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 100
+    }
+   }
+  },
+  {
+   "id": "i-K5p5Zy_82l",
+   "values": {
+    "c-mJ3mPN5dWu": "ขวดน้ำ 2 ใบ",
+    "c-4bDMAnF8dU": "Two water bottles",
+    "c-S06nPMHPYN": "Food & water",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 1300
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0
+    },
+    "c-ykxVqM3zH8": "Worn",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "ใส่ขากระติกบนเฟรม หน้าร้อนเติมน้ำทุกจุดพัก",
+    "c-8pgF3Wx_Wb": "On the bottle cages. In the hot season, refill at every stop",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 110
+    }
+   }
+  },
+  {
+   "id": "i-deQK6S7bD9",
+   "values": {
+    "c-mJ3mPN5dWu": "เสื้อปั่นแห้งไว",
+    "c-4bDMAnF8dU": "Quick-dry riding shirt",
+    "c-S06nPMHPYN": "Clothing",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "Per day",
+    "c-dKJJxkiU33": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 3
+    },
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 150
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.5
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "ซักตอนเย็น แห้งทันใช้วันรุ่งขึ้น",
+    "c-8pgF3Wx_Wb": "Wash it at night and it's dry by morning",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 120
+    }
+   }
+  },
+  {
+   "id": "i-YOgwiq5AVN",
+   "values": {
+    "c-mJ3mPN5dWu": "กางเกงปั่นแบบมีเป้า",
+    "c-4bDMAnF8dU": "Padded cycling shorts",
+    "c-S06nPMHPYN": "Clothing",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "Per day",
+    "c-dKJJxkiU33": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 2
+    },
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 150
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.4
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 130
+    }
+   }
+  },
+  {
+   "id": "i-hGy5ZpQCd6",
+   "values": {
+    "c-mJ3mPN5dWu": "ชุดใส่หลังปั่น",
+    "c-4bDMAnF8dU": "Off-bike clothes",
+    "c-S06nPMHPYN": "Clothing",
+    "c-OVTAQKFJro": [
+     "Hotel",
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 400
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 1.5
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 140
+    }
+   }
+  },
+  {
+   "id": "i-pmYv0XknOE",
+   "values": {
+    "c-mJ3mPN5dWu": "ชุดชั้นในและถุงเท้า",
+    "c-4bDMAnF8dU": "Underwear and socks",
+    "c-S06nPMHPYN": "Clothing",
+    "c-OVTAQKFJro": [
+     "Hotel",
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "Per day",
+    "c-dKJJxkiU33": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 3
+    },
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 80
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.3
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 150
+    }
+   }
+  },
+  {
+   "id": "i-CtHktITPZ5",
+   "values": {
+    "c-mJ3mPN5dWu": "เสื้อกันฝน",
+    "c-4bDMAnF8dU": "Rain jacket",
+    "c-S06nPMHPYN": "Clothing",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [
+     "Rainy"
+    ],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 250
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 1
+    },
+    "c-ykxVqM3zH8": "Access",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "ฝนช่วง มิ.ย.–ต.ค. มักตกเป็นช่วงบ่าย เก็บไว้ในกระเป๋าที่หยิบง่าย",
+    "c-8pgF3Wx_Wb": "June–October rain often comes in the afternoon. Keep it where you can grab it",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 160
+    }
+   }
+  },
+  {
+   "id": "i-lOW3FEuMb1",
+   "values": {
+    "c-mJ3mPN5dWu": "กางเกงกันฝน",
+    "c-4bDMAnF8dU": "Rain pants",
+    "c-S06nPMHPYN": "Clothing",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [
+     "Rainy"
+    ],
+    "c-CPqtvZUrqa": [
+     "Full"
+    ],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 200
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.8
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 170
+    }
+   }
+  },
+  {
+   "id": "i-5ili_CDCW3",
+   "values": {
+    "c-mJ3mPN5dWu": "เสื้อกันหนาวบาง (fleece หรือขนเป็ด)",
+    "c-4bDMAnF8dU": "Warm layer (fleece or down)",
+    "c-S06nPMHPYN": "Clothing",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [
+     "Cool"
+    ],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 350
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 3
+    },
+    "c-ykxVqM3zH8": "Bulky",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "เช้ามืดบนดอยช่วงหน้าหนาวอาจเย็นกว่าในเมืองมาก",
+    "c-8pgF3Wx_Wb": "Early mornings in the mountains can be much colder than in town",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 180
+    }
+   }
+  },
+  {
+   "id": "i-CGw7EhLACP",
+   "values": {
+    "c-mJ3mPN5dWu": "หมวกไหมพรมหรือบัฟ",
+    "c-4bDMAnF8dU": "Beanie or buff",
+    "c-S06nPMHPYN": "Clothing",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [
+     "Cool"
+    ],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 60
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.3
+    },
+    "c-ykxVqM3zH8": "Access",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 190
+    }
+   }
+  },
+  {
+   "id": "i-JOFEGtJ7CU",
+   "values": {
+    "c-mJ3mPN5dWu": "รองเท้าแตะ",
+    "c-4bDMAnF8dU": "Sandals",
+    "c-S06nPMHPYN": "Clothing",
+    "c-OVTAQKFJro": [
+     "Hotel",
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 300
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 1.5
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 200
+    }
+   }
+  },
+  {
+   "id": "i--2KHoSDk33",
+   "values": {
+    "c-mJ3mPN5dWu": "เสื้อกั๊กสะท้อนแสง",
+    "c-4bDMAnF8dU": "Reflective vest",
+    "c-S06nPMHPYN": "Safety",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 100
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.3
+    },
+    "c-ykxVqM3zH8": "Access",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "ให้รถคันอื่นเห็นเราชัดขึ้นตอนเช้ามืดและพลบค่ำ",
+    "c-8pgF3Wx_Wb": "Helps drivers see you at dawn and dusk",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 210
+    }
+   }
+  },
+  {
+   "id": "i-8iEXT-9QPq",
+   "values": {
+    "c-mJ3mPN5dWu": "ไฟหน้า",
+    "c-4bDMAnF8dU": "Front light",
+    "c-S06nPMHPYN": "Safety",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 150
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0
+    },
+    "c-ykxVqM3zH8": "Worn",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": {
+     "rowId": "i-5cTflDL71z",
+     "name": "ไฟหน้า Rockbros M8"
+    },
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 220
+    }
+   }
+  },
+  {
+   "id": "i-791A4fJn3z",
+   "values": {
+    "c-mJ3mPN5dWu": "ไฟท้าย",
+    "c-4bDMAnF8dU": "Rear light",
+    "c-S06nPMHPYN": "Safety",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 50
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0
+    },
+    "c-ykxVqM3zH8": "Worn",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": {
+     "rowId": "i-zBMPQTcD8I",
+     "name": "ไฟท้าย"
+    },
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 230
+    }
+   }
+  },
+  {
+   "id": "i-GDVtua-zhy",
+   "values": {
+    "c-mJ3mPN5dWu": "ล็อก",
+    "c-4bDMAnF8dU": "Lock",
+    "c-S06nPMHPYN": "Safety",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 500
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.3
+    },
+    "c-ykxVqM3zH8": "Heavy",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": {
+     "rowId": "i-eKSz3ZWz5m",
+     "name": "ล็อค"
+    },
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 240
+    }
+   }
+  },
+  {
+   "id": "i-wsKYNc_Lmy",
+   "values": {
+    "c-mJ3mPN5dWu": "ยางในสำรอง",
+    "c-4bDMAnF8dU": "Spare inner tube",
+    "c-S06nPMHPYN": "Repair",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 180
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.3
+    },
+    "c-ykxVqM3zH8": "Heavy",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "ลองเช็กขนาดให้ตรงกับล้อรถ",
+    "c-8pgF3Wx_Wb": "Make sure it matches your wheel size",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 250
+    }
+   }
+  },
+  {
+   "id": "i-OHmTshDajc",
+   "values": {
+    "c-mJ3mPN5dWu": "ชุดปะยาง",
+    "c-4bDMAnF8dU": "Puncture repair kit",
+    "c-S06nPMHPYN": "Repair",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 50
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.1
+    },
+    "c-ykxVqM3zH8": "Access",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": {
+     "rowId": "i-CSrZi4tj0s",
+     "name": "ชุดปะยาง"
+    },
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 260
+    }
+   }
+  },
+  {
+   "id": "i-QdL9OblOqo",
+   "values": {
+    "c-mJ3mPN5dWu": "สูบลมพกพา",
+    "c-4bDMAnF8dU": "Mini pump",
+    "c-S06nPMHPYN": "Repair",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 120
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.2
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": {
+     "rowId": "i-vdhlnLQs4v",
+     "name": "สูบลม"
+    },
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 270
+    }
+   }
+  },
+  {
+   "id": "i-EuT0_9NmQ6",
+   "values": {
+    "c-mJ3mPN5dWu": "ที่งัดยาง",
+    "c-4bDMAnF8dU": "Tire levers",
+    "c-S06nPMHPYN": "Repair",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 30
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.1
+    },
+    "c-ykxVqM3zH8": "Access",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 280
+    }
+   }
+  },
+  {
+   "id": "i-0xy39GOJHV",
+   "values": {
+    "c-mJ3mPN5dWu": "เครื่องมืออเนกประสงค์ (multi-tool)",
+    "c-4bDMAnF8dU": "Multi-tool",
+    "c-S06nPMHPYN": "Repair",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 180
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.1
+    },
+    "c-ykxVqM3zH8": "Heavy",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 290
+    }
+   }
+  },
+  {
+   "id": "i-7OmxwQR3zP",
+   "values": {
+    "c-mJ3mPN5dWu": "ข้อต่อโซ่ปลดเร็ว (quick link)",
+    "c-4bDMAnF8dU": "Chain quick link",
+    "c-S06nPMHPYN": "Repair",
+    "c-OVTAQKFJro": [
+     "Hotel",
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 5
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "ถ้าโซ่ขาด ใช้ต่อโซ่ได้ในไม่กี่นาที",
+    "c-8pgF3Wx_Wb": "Fixes a broken chain in minutes",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 300
+    }
+   }
+  },
+  {
+   "id": "i-eCICX11eoJ",
+   "values": {
+    "c-mJ3mPN5dWu": "น้ำมันโซ่ขวดเล็กและผ้า",
+    "c-4bDMAnF8dU": "Small chain lube and a rag",
+    "c-S06nPMHPYN": "Repair",
+    "c-OVTAQKFJro": [
+     "Hotel",
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 100
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.2
+    },
+    "c-ykxVqM3zH8": "Heavy",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "หลังโดนฝนหรือฝุ่น หยอดน้ำมันโซ่แล้วรถจะปั่นเบาขึ้น",
+    "c-8pgF3Wx_Wb": "After rain or dust, a little lube keeps the chain running smoothly",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 310
+    }
+   }
+  },
+  {
+   "id": "i-UUZQArNHD2",
+   "values": {
+    "c-mJ3mPN5dWu": "เคเบิลไทและเทปพันสายไฟ",
+    "c-4bDMAnF8dU": "Zip ties and tape",
+    "c-S06nPMHPYN": "Repair",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 40
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.1
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 320
+    }
+   }
+  },
+  {
+   "id": "i-lyzRbn2SQX",
+   "values": {
+    "c-mJ3mPN5dWu": "สายรัดยางยืด",
+    "c-4bDMAnF8dU": "Bungee cords or straps",
+    "c-S06nPMHPYN": "Repair",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [
+     "Full"
+    ],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 80
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.1
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "ใช้รัดของบนแร็กหลัง",
+    "c-8pgF3Wx_Wb": "For strapping things to the rear rack",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 330
+    }
+   }
+  },
+  {
+   "id": "i-grNUZRXqP6",
+   "values": {
+    "c-mJ3mPN5dWu": "เต็นท์",
+    "c-4bDMAnF8dU": "Tent",
+    "c-S06nPMHPYN": "Camping",
+    "c-OVTAQKFJro": [
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 1500
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 4
+    },
+    "c-ykxVqM3zH8": "Heavy",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 340
+    }
+   }
+  },
+  {
+   "id": "i-nw7d6pnCpW",
+   "values": {
+    "c-mJ3mPN5dWu": "ถุงนอน",
+    "c-4bDMAnF8dU": "Sleeping bag",
+    "c-S06nPMHPYN": "Camping",
+    "c-OVTAQKFJro": [
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 900
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 8
+    },
+    "c-ykxVqM3zH8": "Bulky",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "หน้าหนาวเลือกถุงนอนที่รับอุณหภูมิต่ำได้",
+    "c-8pgF3Wx_Wb": "In the cool season, bring a warmer bag",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 350
+    }
+   }
+  },
+  {
+   "id": "i-PnMY2RKjeW",
+   "values": {
+    "c-mJ3mPN5dWu": "แผ่นรองนอน",
+    "c-4bDMAnF8dU": "Sleeping pad",
+    "c-S06nPMHPYN": "Camping",
+    "c-OVTAQKFJro": [
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 450
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 3
+    },
+    "c-ykxVqM3zH8": "Bulky",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 360
+    }
+   }
+  },
+  {
+   "id": "i-CAHEeGlvIS",
+   "values": {
+    "c-mJ3mPN5dWu": "หมอนเป่าลม",
+    "c-4bDMAnF8dU": "Inflatable pillow",
+    "c-S06nPMHPYN": "Camping",
+    "c-OVTAQKFJro": [
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 80
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.3
+    },
+    "c-ykxVqM3zH8": "Bulky",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 370
+    }
+   }
+  },
+  {
+   "id": "i-oFWXyMW-PE",
+   "values": {
+    "c-mJ3mPN5dWu": "ฟลายชีตหรือผ้าใบกันฝน",
+    "c-4bDMAnF8dU": "Tarp",
+    "c-S06nPMHPYN": "Camping",
+    "c-OVTAQKFJro": [
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [
+     "Rainy"
+    ],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 350
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 1
+    },
+    "c-ykxVqM3zH8": "Bulky",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "ช่วยให้มีที่หลบฝนตอนกางและเก็บเต็นท์",
+    "c-8pgF3Wx_Wb": "Gives you a dry spot while pitching and packing the tent",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 380
+    }
+   }
+  },
+  {
+   "id": "i-sQ1utApGyY",
+   "values": {
+    "c-mJ3mPN5dWu": "เตาแก๊สพกพาและแก๊ส",
+    "c-4bDMAnF8dU": "Stove and gas",
+    "c-S06nPMHPYN": "Camping",
+    "c-OVTAQKFJro": [
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [
+     "Full"
+    ],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 450
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 1.5
+    },
+    "c-ykxVqM3zH8": "Heavy",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "แก๊สกระป๋องขึ้นเครื่องบินไม่ได้ ซื้อในเชียงใหม่ได้",
+    "c-8pgF3Wx_Wb": "Gas canisters can't fly with you. You can buy them in Chiang Mai",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 390
+    }
+   }
+  },
+  {
+   "id": "i-xzeWgjRgGT",
+   "values": {
+    "c-mJ3mPN5dWu": "หม้อและช้อน",
+    "c-4bDMAnF8dU": "Pot and spoon",
+    "c-S06nPMHPYN": "Camping",
+    "c-OVTAQKFJro": [
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [
+     "Full"
+    ],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 250
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 1.2
+    },
+    "c-ykxVqM3zH8": "Heavy",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 400
+    }
+   }
+  },
+  {
+   "id": "i-aAQIolsgmS",
+   "values": {
+    "c-mJ3mPN5dWu": "ไฟฉายคาดหัว",
+    "c-4bDMAnF8dU": "Headlamp",
+    "c-S06nPMHPYN": "Electronics",
+    "c-OVTAQKFJro": [
+     "Hotel",
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 80
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.1
+    },
+    "c-ykxVqM3zH8": "Access",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 410
+    }
+   }
+  },
+  {
+   "id": "i-POY-ggjBkc",
+   "values": {
+    "c-mJ3mPN5dWu": "มือถือพร้อมแผนที่ออฟไลน์",
+    "c-4bDMAnF8dU": "Phone with offline maps",
+    "c-S06nPMHPYN": "Electronics",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 200
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0
+    },
+    "c-ykxVqM3zH8": "Valuable",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "โหลดแผนที่ไว้ก่อน บางช่วงบนดอยไม่มีสัญญาณ",
+    "c-8pgF3Wx_Wb": "Download maps first. Some mountain roads have no signal",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 420
+    }
+   }
+  },
+  {
+   "id": "i-cdAhfpe8KP",
+   "values": {
+    "c-mJ3mPN5dWu": "ที่ยึดมือถือ",
+    "c-4bDMAnF8dU": "Phone mount",
+    "c-S06nPMHPYN": "Electronics",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 80
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0
+    },
+    "c-ykxVqM3zH8": "Worn",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": {
+     "rowId": "i-hw4qcosG8Z",
+     "name": "ที่ยึดมือถือ"
+    },
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 430
+    }
+   }
+  },
+  {
+   "id": "i-jPk2KEiUki",
+   "values": {
+    "c-mJ3mPN5dWu": "พาวเวอร์แบงก์",
+    "c-4bDMAnF8dU": "Power bank",
+    "c-S06nPMHPYN": "Electronics",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 300
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.2
+    },
+    "c-ykxVqM3zH8": "Heavy",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 440
+    }
+   }
+  },
+  {
+   "id": "i-T6XeSGXmT6",
+   "values": {
+    "c-mJ3mPN5dWu": "สายชาร์จ",
+    "c-4bDMAnF8dU": "Charging cables",
+    "c-S06nPMHPYN": "Electronics",
+    "c-OVTAQKFJro": [
+     "Hotel",
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 80
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.2
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 450
+    }
+   }
+  },
+  {
+   "id": "i-hzTVhsBwPW",
+   "values": {
+    "c-mJ3mPN5dWu": "ปลั๊กแปลง",
+    "c-4bDMAnF8dU": "Plug adapter",
+    "c-S06nPMHPYN": "Electronics",
+    "c-OVTAQKFJro": [
+     "Hotel",
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Visitors",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 80
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.1
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "ไทยใช้ปลั๊กแบบ A และ C",
+    "c-8pgF3Wx_Wb": "Thailand uses type A and C plugs",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 460
+    }
+   }
+  },
+  {
+   "id": "i-0Y60xfdYyu",
+   "values": {
+    "c-mJ3mPN5dWu": "ถุงกันน้ำหรือถุงซิป",
+    "c-4bDMAnF8dU": "Dry bags or zip bags",
+    "c-S06nPMHPYN": "Electronics",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [
+     "Rainy"
+    ],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 50
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.1
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "ใส่มือถือ เอกสาร และเสื้อผ้าแห้ง",
+    "c-8pgF3Wx_Wb": "For your phone, documents and dry clothes",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 470
+    }
+   }
+  },
+  {
+   "id": "i-CFhPdMCi-I",
+   "values": {
+    "c-mJ3mPN5dWu": "ขนมให้พลังงาน",
+    "c-4bDMAnF8dU": "Energy snacks",
+    "c-S06nPMHPYN": "Food & water",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "Per day",
+    "c-dKJJxkiU33": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 4
+    },
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 200
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.5
+    },
+    "c-ykxVqM3zH8": "Access",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "ร้านค้าระหว่างทางมีน้อยบนดอย",
+    "c-8pgF3Wx_Wb": "Shops are few and far between in the mountains",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 480
+    }
+   }
+  },
+  {
+   "id": "i-bnv1fGNn52",
+   "values": {
+    "c-mJ3mPN5dWu": "เกลือแร่ผง",
+    "c-4bDMAnF8dU": "Electrolyte powder",
+    "c-S06nPMHPYN": "Food & water",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [
+     "Hot"
+    ],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "Per day",
+    "c-dKJJxkiU33": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 5
+    },
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 20
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.1
+    },
+    "c-ykxVqM3zH8": "Access",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 490
+    }
+   }
+  },
+  {
+   "id": "i-UG7FUGSqhz",
+   "values": {
+    "c-mJ3mPN5dWu": "ถุงน้ำพับได้ 2 ลิตร",
+    "c-4bDMAnF8dU": "Collapsible 2 L water bag",
+    "c-S06nPMHPYN": "Food & water",
+    "c-OVTAQKFJro": [
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 60
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.2
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 500
+    }
+   }
+  },
+  {
+   "id": "i-HzxUs_JVLZ",
+   "values": {
+    "c-mJ3mPN5dWu": "ครีมกันแดด",
+    "c-4bDMAnF8dU": "Sunscreen",
+    "c-S06nPMHPYN": "Personal care",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 100
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.1
+    },
+    "c-ykxVqM3zH8": "Access",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 510
+    }
+   }
+  },
+  {
+   "id": "i-CmT9KfHDuS",
+   "values": {
+    "c-mJ3mPN5dWu": "ยากันยุง",
+    "c-4bDMAnF8dU": "Insect repellent",
+    "c-S06nPMHPYN": "Personal care",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 100
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.1
+    },
+    "c-ykxVqM3zH8": "Access",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 520
+    }
+   }
+  },
+  {
+   "id": "i-pLXO0MC9QP",
+   "values": {
+    "c-mJ3mPN5dWu": "ชุดปฐมพยาบาล",
+    "c-4bDMAnF8dU": "First-aid kit",
+    "c-S06nPMHPYN": "Personal care",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 200
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.5
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 530
+    }
+   }
+  },
+  {
+   "id": "i-JOknfprsiV",
+   "values": {
+    "c-mJ3mPN5dWu": "ยาประจำตัว",
+    "c-4bDMAnF8dU": "Personal medicine",
+    "c-S06nPMHPYN": "Personal care",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 50
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.1
+    },
+    "c-ykxVqM3zH8": "Valuable",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 540
+    }
+   }
+  },
+  {
+   "id": "i-xmxF7b8mzG",
+   "values": {
+    "c-mJ3mPN5dWu": "ครีมกันเสียดสี",
+    "c-4bDMAnF8dU": "Chamois cream",
+    "c-S06nPMHPYN": "Personal care",
+    "c-OVTAQKFJro": [
+     "Hotel",
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 60
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.1
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "ช่วยให้นั่งอานหลายวันติดกันสบายขึ้น",
+    "c-8pgF3Wx_Wb": "Makes several days in the saddle more comfortable",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 550
+    }
+   }
+  },
+  {
+   "id": "i-Aac0heDHgU",
+   "values": {
+    "c-mJ3mPN5dWu": "แปรงฟันและของใช้ส่วนตัว",
+    "c-4bDMAnF8dU": "Toiletries",
+    "c-S06nPMHPYN": "Personal care",
+    "c-OVTAQKFJro": [
+     "Hotel",
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 300
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 1
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 560
+    }
+   }
+  },
+  {
+   "id": "i-OpIkh2S5BX",
+   "values": {
+    "c-mJ3mPN5dWu": "ผ้าเช็ดตัวแห้งไว",
+    "c-4bDMAnF8dU": "Quick-dry towel",
+    "c-S06nPMHPYN": "Personal care",
+    "c-OVTAQKFJro": [
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 150
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.8
+    },
+    "c-ykxVqM3zH8": "Bulky",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 570
+    }
+   }
+  },
+  {
+   "id": "i-UuZFPd_QlY",
+   "values": {
+    "c-mJ3mPN5dWu": "ทิชชูเปียก",
+    "c-4bDMAnF8dU": "Wet wipes",
+    "c-S06nPMHPYN": "Personal care",
+    "c-OVTAQKFJro": [],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 100
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.3
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "",
+    "c-8pgF3Wx_Wb": "",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 580
+    }
+   }
+  },
+  {
+   "id": "i-SUY0mEAUct",
+   "values": {
+    "c-mJ3mPN5dWu": "กระดาษชำระและถุงขยะ",
+    "c-4bDMAnF8dU": "Toilet paper and a trash bag",
+    "c-S06nPMHPYN": "Personal care",
+    "c-OVTAQKFJro": [
+     "Camping"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 80
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.3
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": true,
+    "c-nPIfK6orAX": "เก็บขยะกลับมาทิ้งในเมือง",
+    "c-8pgF3Wx_Wb": "Pack your trash out",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 590
+    }
+   }
+  },
+  {
+   "id": "i-zk7BK_E4Mo",
+   "values": {
+    "c-mJ3mPN5dWu": "เป้หรือถุงผ้าพับได้",
+    "c-4bDMAnF8dU": "Packable daypack",
+    "c-S06nPMHPYN": "Clothing",
+    "c-OVTAQKFJro": [
+     "Hotel"
+    ],
+    "c-LPRAVXIdF9": [],
+    "c-CPqtvZUrqa": [
+     "Full"
+    ],
+    "c-e29cgqvLeS": "Everyone",
+    "c-2afnKsULAl": "One",
+    "c-dKJJxkiU33": "",
+    "c-H8s3zUM8e9": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 120
+    },
+    "c-Z1wZh48ocD": {
+     "type": "num",
+     "precision": 1,
+     "grouping": false,
+     "scalar": 0.5
+    },
+    "c-ykxVqM3zH8": "Anywhere",
+    "c-2qiGEGw4uN": false,
+    "c-nPIfK6orAX": "ใช้ตอนเดินเที่ยวหลังจอดรถ",
+    "c-8pgF3Wx_Wb": "For walking around after you park the bike",
+    "c-pXIMC-MCHt": "",
+    "c-tMO04T6Lot": true,
+    "c-vjrVE-Xicp": {
+     "type": "num",
+     "precision": 0,
+     "grouping": true,
+     "scalar": 600
+    }
+   }
+  }
+ ]
+}
