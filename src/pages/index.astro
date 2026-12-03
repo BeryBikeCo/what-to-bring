@@ -1,0 +1,14 @@
+---
+// Thai page (placeholder until lesson 4 builds PackingPage).
+import Base from '../layouts/Base.astro';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+
+<Base lang="th" alternates={{ th: '', en: 'en/' }}>
+  <main class="container" style="padding-block: var(--section-y)">
+    <p class="eyebrow">Bery Bike &amp; Co</p>
+    <h1>เตรียมของออกทริปจักรยาน</h1>
+    <p>[กำลังสร้าง] เครื่องมือนี้จะช่วยทำรายการของที่ต้องเตรียม</p>
+    <p><a href={`${base}en/`}>English</a></p>
+  </main>
+</Base>

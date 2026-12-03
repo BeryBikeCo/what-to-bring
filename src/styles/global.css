@@ -1,0 +1,182 @@
+/* Bery Bike & Co — base styles and brand tokens (copied from berybikeco-website; keep in step) */
+
+:root {
+  --berry: #7a1f3d;
+  --berry-dark: #5a142c;
+  --berry-tint: #f4e9ed;
+  --leaf: #3d7a3a;
+  --leaf-tint: #e8f0e5;
+  --leaf-ink: #2c5a29;
+  --leaf-on-dark: #a9d3a2;
+
+  --ink: #1f1a1c;
+  --muted: #5e5559;
+  --line: #e7e2e4;
+  --field: #d9d1d4;
+  --surface: #f6f3f4;
+  --white: #ffffff;
+
+  --night: #221a1d;
+  --night-card: #2e2528;
+  --night-photo: #3a3034;
+  --night-muted: #cfc5c9;
+
+  --font-display: 'Bricolage Grotesque', 'IBM Plex Sans Thai', system-ui, sans-serif;
+  --font-body: 'IBM Plex Sans Thai', system-ui, sans-serif;
+  /* Plex Mono has no Thai letters, so Thai falls back to Plex Sans Thai */
+  --font-mono: 'IBM Plex Mono', 'IBM Plex Sans Thai', ui-monospace, monospace;
+
+  --gutter: clamp(16px, 4vw, 40px);
+  --section-y: clamp(56px, 7vw, 96px);
+  --radius: 18px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--berry);
+}
+a:hover {
+  color: var(--berry-dark);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+:focus-visible {
+  outline: 3px solid var(--leaf);
+  outline-offset: 2px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  padding-block: var(--section-y);
+}
+
+.section-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 32px;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(30px, 3.4vw, 42px);
+  line-height: 1.2;
+}
+
+.section-sub {
+  color: var(--muted);
+  font-size: 18px;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.placeholder {
+  font-size: 13px;
+  color: var(--muted);
+  text-align: center;
+  padding: 16px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 22px;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 16px;
+}
+
+.btn-berry {
+  background: var(--berry);
+  color: var(--white);
+}
+.btn-berry:hover {
+  background: var(--berry-dark);
+  color: var(--white);
+}
+
+.btn-outline {
+  border: 1.5px solid currentColor;
+  border-radius: 10px;
+  background: transparent;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Date fields: iPhone Safari gives them a fixed width that won't shrink,
+   so two side by side overlapped. Let them fill their column instead. */
+input[type='date'] {
+  -webkit-appearance: none;
+  appearance: none;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+  line-height: 1.2;
+}
+input[type='date']::-webkit-date-and-time-value {
+  text-align: left;
+  margin: 0;
+}
+label:has(> input[type='date']) {
+  min-width: 0;
+}
+
+/* Phones: the header stays at the top, so jump links stop below it. */
+@media (max-width: 899px) {
+  html {
+    scroll-padding-top: 76px;
+  }
+}

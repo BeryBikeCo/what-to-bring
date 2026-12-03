@@ -1,0 +1,14 @@
+---
+// English page (placeholder until lesson 4 builds PackingPage).
+import Base from '../../layouts/Base.astro';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+
+<Base lang="en" alternates={{ th: '', en: 'en/' }}>
+  <main class="container" style="padding-block: var(--section-y)">
+    <p class="eyebrow">Bery Bike &amp; Co</p>
+    <h1>What to bring on a bike trip</h1>
+    <p>[Under construction] This tool will build your packing list.</p>
+    <p><a href={base}>ภาษาไทย</a></p>
+  </main>
+</Base>

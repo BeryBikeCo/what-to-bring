@@ -1,0 +1,19 @@
+# build output
+dist/
+.astro/
+
+# dependencies
+node_modules/
+
+# logs
+npm-debug.log*
+
+# environment / secrets — never commit these
+.env
+.env.*
+
+# OS files
+.DS_Store
+
+# made at build time from Superhuman Docs (scripts/packing-content.mjs)
+src/data/generated/
